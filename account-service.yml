@@ -11,14 +11,14 @@ spring:
 
 app:
   payment:
-    provider: ${APP_PAYMENT_PROVIDER:mock}
+    provider: ${APP_PAYMENT_PROVIDER:razorpay}
 
 razorpay:
   key:
-    id: ${RAZORPAY_KEY_ID:rzp_test_placeholder}
-    secret: ${RAZORPAY_KEY_SECRET:placeholder}
+    id: ${RAZORPAY_KEY_ID:rzp_test_U3ZeLH6yhR4BwF}
+    secret: ${RAZORPAY_KEY_SECRET:bJXgTmZmysS2RNfAxghAhyxD}
   webhook:
-    secret: ${RAZORPAY_WEBHOOK_SECRET:placeholder}
+    secret: ${RAZORPAY_WEBHOOK_SECRET:lovable_secret_ash200327}
 
 stripe:
   api:
@@ -43,10 +43,10 @@ app:
 
 razorpay:
   key:
-    id: ${RAZORPAY_KEY_ID:}
-    secret: ${RAZORPAY_KEY_SECRET:}
+    id: ${RAZORPAY_KEY_ID:rzp_test_U3ZeLH6yhR4BwF}
+    secret: ${RAZORPAY_KEY_SECRET:bJXgTmZmysS2RNfAxghAhyxD}
   webhook:
-    secret: ${RAZORPAY_WEBHOOK_SECRET:}
+    secret: ${RAZORPAY_WEBHOOK_SECRET:lovable_secret_ash200327}
 
 stripe:
   api:
